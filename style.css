@@ -1,0 +1,203 @@
+:root {
+    /* Background Colors */
+    --page-bg-color: hsl(30, 54%, 90%);
+    --card-bg-color: hsl(0, 0%, 100%);
+    --preparation-bg-color: hsl(330, 100%, 98%);
+
+    /* Text Colors */
+    --heading-color: hsl(24, 5%, 18%);
+    --paragraph-color: hsl(30, 10%, 34%);
+
+    /* Section Heading Colors */
+    --section-heading-color: hsl(14, 45%, 36%);
+    --preparation-heading-color: hsl(332, 51%, 32%);
+
+    /* Border Colors */
+    --border-color: hsl(30, 18%, 87%);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: var(--page-bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 1.875rem;
+    font-family: "Young Serif", "Outfit", sans-serif;
+}
+
+.recipe-card {
+    width: 55vw;
+    max-height: 90%;
+    background-color: var(--card-bg-color);
+    padding: 1.688rem;
+    border-radius: 10px;
+}
+
+.image-section img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    text-align: center;
+
+}
+
+.recipe-content {
+    margin-top: 1.45rem;
+}
+
+
+h1 {
+    font-size: 2.25rem;
+    font-family: "Young Serif";
+    font-weight: 500;
+    color: var(--heading-color);
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 400;
+    font-family: "Outfit";
+    color: var(--paragraph-color);
+    margin-top: 0.75rem;
+}
+
+.prepration-section {
+    background-color: var(--preparation-bg-color);
+    margin-top: 1.875rem;
+    padding: 0.938rem 1.25rem;
+    border-radius: 10px;
+
+}
+
+.prepration-section h2 {
+    color: var(--preparation-heading-color);
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+
+}
+
+.prepration-section ul {
+    list-style: circle var(--heading-color);
+    margin-left: 1.375rem;
+}
+
+.prepration-section p span,
+.instruction-section p span {
+    color: var(--heading-color);
+    font-size: 1.063rem;
+    font-weight: 600;
+    margin: 0.75rem;
+
+}
+
+.ingredients-section,
+.instruction-section {
+    padding: 0.75rem;
+
+}
+
+.ingredients-section h2,
+.instruction-section h2,
+.nutrition-section h2 {
+    font-family: "Young Serif", sans-serif;
+    font-size: 1.75rem;
+    font-weight: 500;
+    color: var(--section-heading-color);
+    margin: 1.875rem 0px;
+}
+
+.ingredients-section ul {
+    margin: 1.375rem;
+}
+
+.ingredients-section p {
+    margin: 0.75rem;
+}
+
+.instruction-section ol {
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+    margin-left: 1.375rem;
+    margin-bottom: 1.5rem;
+
+}
+
+.instruction-section p span {
+    margin-right: 0.05rem;
+}
+
+
+table.nutrition {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Outfit", sans-serif;
+    color: var(--paragraph-color);
+}
+
+.nutrition caption {
+    text-align: left;
+    margin-bottom: 1.5rem;
+    font-size: 1.063rem;
+    color: var(--paragraph-color);
+
+}
+
+.nutrition th,
+.nutrition td {
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #b9b7b7;
+    text-align: left;
+}
+
+.nutrition th {
+    width: 45%;
+    font-weight: normal;
+}
+
+.nutrition td {
+    color: var(--section-heading-color);
+    font-weight: bold;
+}
+
+footer {
+    margin: 1.765rem;
+}
+
+.attribution {
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media screen and (max-width: 786px) {
+
+    body {
+        margin-top: 0;
+    }
+
+    .recipe-card {
+        width: 100vw;
+        padding: 0;
+    }
+
+    .image-section img {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .recipe-content {
+        padding: 1.688rem;
+    }
+}
