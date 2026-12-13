@@ -190,6 +190,8 @@ footer {
     .recipe-card {
         width: 100vw;
         padding: 0;
+        border-radius: 0;
+        padding-bottom:20px;
     }
 
     .image-section img {
