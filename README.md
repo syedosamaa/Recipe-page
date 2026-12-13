@@ -1,5 +1,4 @@
-
-(./preview.jpg)
+![Recipe Page Preview](./preview.jpg)
 
 # Recipe Page
 
